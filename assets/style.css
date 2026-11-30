@@ -34,7 +34,7 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
 .insight-body .insight-tags span{background:#edf4f8;color:#355873;border-radius:3px;padding:4px 7px;font-size:9px;font-weight:700}
 .insight-body .insight-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto}
 .insight-body .insight-actions a{margin-top:0}
-@media(max-width:560px){.insight-photo{height:180px}.insight-date{width:56px;height:56px;bottom:-19px}.insight-body{padding-top:28px}}
+@media(max-width:560px){.insight-photo{height:180px}.insight-date{width:56px;height:56px;bottom:-12px}.insight-body{padding-top:28px}}
 
 /* Home page redesign previews and compact Blog page */
 .home-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
