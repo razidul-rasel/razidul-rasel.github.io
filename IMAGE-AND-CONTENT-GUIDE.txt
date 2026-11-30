@@ -28,3 +28,8 @@ GitHub Pages folder routes are extensionless; the trailing slash is normal.
 
 GITHUB UPLOAD
 Upload the ZIP contents into the root of your existing repository, replacing same-name files and adding the new folders. Keep assets/ and all page folders. Do not upload the ZIP file itself.
+
+BLOG UPDATE
+Added /blog/ page with two short-form articles: Laravel Meetup 2024 and Fire International Marathon 102. No Read More links are used. Blog cover images are illustrative gradient placeholders; replace them later with your event/run photos.
+Home page now presents Skills, Experience, and Education previews and omits the separate Explore Professional Profile block.
+Experience page removes the duplicate award/recognition cards previously shown in Insights.
