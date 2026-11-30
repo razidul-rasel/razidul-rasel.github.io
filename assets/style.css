@@ -63,7 +63,7 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
 .insight-photo {
     position: relative;
     overflow: hidden;
-    height: 2380px;
+    height: 380px;
 }
 
 .insight-photo img {
