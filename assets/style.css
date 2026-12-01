@@ -82,7 +82,7 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
 /* Blog image and date badge */
 .blog-cover {
     position: relative;
-    height: 220px;
+    height: 400px;
     overflow: visible;
 }
 
