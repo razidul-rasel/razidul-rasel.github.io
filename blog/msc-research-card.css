@@ -1,0 +1,16 @@
+
+/* MSc research blog card Read details link */
+.read-details-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  background: #173c61;
+  color: #fff !important;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+}
+.read-details-btn:hover { opacity: .88; }
